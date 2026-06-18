@@ -1,0 +1,69 @@
+{
+  "name": "Institut de Formation Professionnelle Global Skills",
+  "short_name": "IFP Global Skills",
+  "legal_name": "Global Skills Vocational Training Institute",
+  "description": "L'Institut de Formation Professionnelle GLOBAL SKILLS est un établissement innovant et dynamique, dédié à offrir des formations professionnelles de qualité, adaptées aux besoins du marché du travail actuel. Il permet aux apprenants de renforcer leur potentiel d'emploi, booster leur carrière et élargir leurs champs d'actions.",
+  "agrement": {
+    "numero": "000384/MINEFOP/SG/DFOP/SDGSF/CSACD/CBAC",
+    "date": "19 Juin 2025",
+    "ministere": "MINEFOP"
+  },
+  "NIU": "M072517890849C",
+  "location": {
+    "ville": "Yaoundé",
+    "quartier": "Ngousso",
+    "details": "Immeuble MEZA CLUB, 3e Étage",
+    "campus_secondaire": "Mendong Yaoundé, Tradex Simbock"
+  },
+  "contacts": {
+    "telephone": "+237 640 20 41 12",
+    "whatsapp": "+237 680 37 96 02",
+    "email": "globalskills524@gmail.com"
+  },
+  "website": "https://globalskillsacademy.net",
+  "socials": {
+    "facebook": "Global Skills Vocational Training Institute"
+  },
+  "partners": [
+    "Chets Vision",
+    "Auto-École Global Skills"
+  ],
+  "personnel": {
+    "direction": "Laura ESSOMBA",
+    "assistante_direction": "Maiva DJOUFACK"
+  },
+  "domaines_formation": [
+    {
+      "domaine": "Gestion",
+      "nombre_specialites": 8
+    },
+    {
+      "domaine": "Bureautique",
+      "nombre_specialites": 3
+    },
+    {
+      "domaine": "Informatique & Numérique",
+      "nombre_specialites": 4
+    },
+    {
+      "domaine": "Langues Étrangères",
+      "nombre_specialites": 8
+    }
+  ],
+  "services": [
+    "Formations Professionnelles (12 mois)",
+    "Formations Accélérées (4 mois)",
+    "Cours de Langues Étrangères",
+    "Auto-École"
+  ],
+  "langues_enseignees": [
+    "Allemand",
+    "Anglais",
+    "Arabe",
+    "Chinois",
+    "Espagnol",
+    "Français",
+    "Italien",
+    "Russe"
+  ]
+}

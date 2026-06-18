@@ -1,0 +1,176 @@
+[
+    {
+  "type": "Auto-École",
+  "description": "Formation bilingue (Français/Anglais) pour l'obtention du permis de conduire.",
+  "duree_formation": "2 mois",
+  "frais_inscription": "10000 FCFA",
+  "cout_formation": "70000 FCFA",
+  "horaires": {
+    "cours_matin": "08h00 - 09h00",
+    "cours_soir": "À partir de 15h00"
+  },
+  "permis": [
+    {
+      "categorie": "B",
+      "description": "Véhicules légers (voitures)",
+      "langue": ["Français", "Anglais"]
+    },
+    {
+      "categorie": "A",
+      "description": "Motocycles"
+    },
+    {
+      "categorie": "C",
+      "description": "Poids lourds"
+    },
+    {
+      "categorie": "D",
+      "description": "Transport en commun (bus)"
+    },
+    {
+      "categorie": "E",
+      "description": "Véhicules avec remorque"
+    },
+    {
+      "categorie": "International",
+      "description": "Permis de conduire international"
+    }
+  ]
+},
+  {
+    "type": "Formation Diplômante",
+    "diplome": ["DQP", "CQP"],
+    "duree_formation": "9 mois",
+    "stage": "3 mois",
+    "duree_totale": "12 mois",
+    "cout_formation": "350000 FCFA",
+    "frais_inscription": "25000 FCFA",
+    "certification": "Diplôme professionnel reconnu par le Ministère (MINEFOP)",
+    "formations": [
+      {
+        "nom": "Douane et Transit",
+        "conditions_acces": "BAC/GCE A LEVEL"
+      },
+      {
+        "nom": "Qualité, Hygiène, Sécurité, Environnement (QHSE)",
+        "conditions_acces": "BAC/GCE A LEVEL"
+      },
+      {
+        "nom": "Logistique et Transport",
+        "conditions_acces": "BAC/GCE A LEVEL"
+      },
+      {
+        "nom": "Entrepreneuriat",
+        "conditions_acces": "BEPC/GCE O LEVEL"
+      },
+      {
+        "nom": "Gestion des Projets",
+        "conditions_acces": "LICENCE/BACHELOR"
+      },
+      {
+        "nom": "Fiscalité",
+        "conditions_acces": "BAC/GCE A LEVEL"
+      },
+      {
+        "nom": "Marketing Digital",
+        "conditions_acces": "BAC/GCE A LEVEL"
+      },
+      {
+        "nom": "Secrétariat Bureautique",
+        "conditions_acces": "3è/BEPC/GCE O LEVEL"
+      },
+      {
+        "nom": "Secrétariat Comptable",
+        "conditions_acces": "PREMIERE/LOWER SIXTH"
+      },
+      {
+        "nom": "Secrétariat de Direction",
+        "conditions_acces": "BAC/GCE A LEVEL"
+      },
+      {
+        "nom": "Développement d'Application",
+        "conditions_acces": "BAC/GCE A LEVEL"
+      },
+      {
+        "nom": "Montage Audio Visuel",
+        "conditions_acces": "3è/BEPC/GCE O LEVEL"
+      },
+      {
+        "nom": "Maintenance des Réseaux Informatiques",
+        "conditions_acces": "TERMINALE/UPPER SIXTH"
+      },
+      {
+        "nom": "Comptabilité Informatisée et Gestion",
+        "conditions_acces": "TERMINALE/UPPER SIXTH"
+      },
+      {
+        "nom": "Graphisme de Production",
+        "conditions_acces": "TERMINALE/UPPER SIXTH"
+      }
+    ]
+  },
+  {
+    "type": "Formation Accélérée",
+    "diplome": ["Certificat de Compétence"],
+    "duree_formation": "3 mois",
+    "stage": "1 mois",
+    "duree_totale": "4 mois",
+    "cout_formation": "120000 FCFA",
+    "frais_inscription": "25000 FCFA",
+    "certification": "Certificat de compétence",
+    "formations": [
+      "Douane et Transit",
+      "Qualité, Hygiène, Sécurité, Environnement (QHSE)",
+      "Logistique et Transport",
+      "Entrepreneuriat",
+      "Gestion des Projets",
+      "Fiscalité",
+      "Marketing Digital",
+      "Secrétariat Bureautique",
+      "Secrétariat Comptable",
+      "Secrétariat de Direction",
+      "Développement d'Application",
+      "Montage Audio Visuel",
+      "Maintenance des Réseaux Informatiques",
+      "Comptabilité Informatisée et Gestion",
+      "Graphisme de Production"
+    ]
+  },
+  {
+    "type": "Cours de Langues Étrangères",
+    "sous_categories": [
+      {
+        "nom": "Formation Générale (niveaux A1 à C1)",
+        "duree_formation": "Par niveau",
+        "frais_inscription": "25000 FCFA",
+        "cout_formation": "Par niveau",
+        "diplome_national": "CQP",
+        "diplome_international": "Selon la langue choisie",
+        "langues": [
+          "Allemand",
+          "Anglais",
+          "Arabe",
+          "Chinois (Mandarin)",
+          "Espagnol",
+          "Français",
+          "Italien",
+          "Russe"
+        ]
+      },
+      {
+        "nom": "Préparation aux Examens Internationaux",
+        "frais_inscription": "10000 FCFA",
+        "cout_formation": "60000 FCFA/mois",
+        "examens": {
+          "Allemand": ["Goethe Zertifikate"],
+          "Anglais": ["IELTS", "TOEFL", "TOEIC"],
+          "Arabe": ["CIMA"],
+          "Chinois": ["HSK"],
+          "Espagnol": ["DELE"],
+          "Français": ["TCF", "TEF", "DALF", "DELF"],
+          "Italien": ["CELI", "CILS"]
+        }
+      }
+    ]
+  }
+]
